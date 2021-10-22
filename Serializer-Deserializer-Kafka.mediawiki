@@ -1,0 +1,16 @@
+When you create your [https://github.com/bteixeira691/EventBus/blob/master/EventBus/Kafka/KafkaConnection.cs ProducerBuilder and ConsumerBuilder] you have to define the SetValueSerializer and SetValueDeserializer. I'm using the JsonConvert.SerializeObject(...) [https://www.newtonsoft.com/json Newtonsoft.Json].
+
+=== Serializer ===
+ public byte[] Serialize(T data, SerializationContext context)
+ {
+   var message = JsonConvert.SerializeObject(data);
+   return Encoding.UTF8.GetBytes(message);
+ }
+
+=== Deserializer ===
+
+ T IDeserializer<T>.Deserialize(ReadOnlySpan<byte> data, bool isNull, SerializationContext context)
+ {
+    var dataString = Encoding.UTF8.GetString(data.ToArray());
+    return JsonConvert.DeserializeObject<T>(dataString);
+ }
