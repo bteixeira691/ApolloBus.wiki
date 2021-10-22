@@ -24,3 +24,4 @@ ApolloBus use the message name to use for the Topic name.
             }
         }
 
+[https://github.com/bteixeira691/ApolloBus/blob/master/EventBus/Kafka/EventBusKafka.cs ApolloBus]
