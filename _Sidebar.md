@@ -11,7 +11,7 @@
 
 # [Kafka][kafka]
 * [Serializer/Deserializer][serializerDeserializerKafka]
-
+* [Topic][topicKafka]
 
 [event]: https://github.com/bteixeira691/ApolloBus/wiki/The-Message
 [publish]: https://github.com/bteixeira691/ApolloBus/wiki/Publish-Message
@@ -23,3 +23,4 @@
 
 [kafka]: https://github.com/bteixeira691/ApolloBus/wiki/Kafka
 [serializerDeserializerKafka]: https://github.com/bteixeira691/ApolloBus/wiki/Serializer-Deserializer-Kafka
+[topicKafka]: https://github.com/bteixeira691/ApolloBus/wiki/Topic-Kafka
