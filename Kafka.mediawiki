@@ -1,3 +1,6 @@
+I'm using [https://docs.confluent.io/clients-confluent-kafka-dotnet/current/overview.html Confluent.Kafka] version 1.8.1. I'm also [https://serilog.net/ Serilog] for all the logging and [https://www.newtonsoft.com/json Newtonsoft.Json] for serialization and deserialization.
+
+== Register ==
 To register the ApolloBus, you need to AddKafka(...)  [https://github.com/bteixeira691/ApolloBus/blob/master/Samples/Kafka/MicroserviceA/Startup.cs StartupFile]
 
 
