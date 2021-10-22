@@ -1,5 +1,4 @@
 # ApolloBus
-* [Home][home]
 * [Event][event]
 * [Publish Message][publish]
 * [Handler][handler]
