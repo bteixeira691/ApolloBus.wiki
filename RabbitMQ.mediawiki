@@ -1,4 +1,4 @@
-I'm using the [RabbitMQ Client](https://www.rabbitmq.com/dotnet.html) version 6.2.2. I'm also using [Polly](https://github.com/App-vNext/Polly) for retries and [Serilog](https://serilog.net/) for all the logging. And [Newtonsoft.Json](https://www.newtonsoft.com/json) for serialization and deserilization.
+I'm using the [https://www.rabbitmq.com/dotnet.html RabbitMQ Client] version 6.2.2. I'm also using [https://github.com/App-vNext/Polly Polly] for retries and [https://serilog.net/ Serilog] for all the logging. And [https://www.newtonsoft.com/json Newtonsoft.Json] for serialization and deserialization.
 
 == Register ==
 
