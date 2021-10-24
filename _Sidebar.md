@@ -14,6 +14,7 @@
 * [Topic][topicKafka]
 
 # [ServiceBus Azure][serviceBusAzure]
+* [Topic/Queue][topicQueueServiceBus]
 
 [event]: https://github.com/bteixeira691/ApolloBus/wiki/The-Message
 [publish]: https://github.com/bteixeira691/ApolloBus/wiki/Publish-Message
@@ -28,3 +29,4 @@
 [topicKafka]: https://github.com/bteixeira691/ApolloBus/wiki/Topic-Kafka
 
 [serviceBusAzure]: https://github.com/bteixeira691/ApolloBus/wiki/ServiceBus-Azure
+[topicQueueServiceBus]: https://github.com/bteixeira691/ApolloBus/wiki/Topic-or-Queue-ServiceBus-Azure
