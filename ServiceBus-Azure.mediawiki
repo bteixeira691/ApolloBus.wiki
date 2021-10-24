@@ -2,7 +2,7 @@ I'm using the [https://docs.microsoft.com/en-us/dotnet/api/azure.messaging.servi
 
 == Register ==
 
-To register the ApolloBus, you need to addRabbitMq(...)  [https://github.com/bteixeira691/ApolloBus/blob/master/Samples/RabbitMQ/MicroserviceA/Startup.cs StartupFile]
+To register the ApolloBus, you need to AddServiceBus(...)  [https://github.com/bteixeira691/ApolloBus/blob/master/Samples/ServiceBus/MicroserviceA/Startup.cs StartupFile]
 
 
   public void ConfigureServices(IServiceCollection services)
