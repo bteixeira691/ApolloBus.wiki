@@ -27,6 +27,5 @@ To add the configuration, you need to write in your appsettings the following co
 
 To add configuration we need to add the object [https://docs.confluent.io/platform/current/clients/confluent-kafka-dotnet/_site/api/Confluent.Kafka.ProducerConfig.html ProducerConfig] and [https://docs.confluent.io/platform/current/clients/confluent-kafka-dotnet/_site/api/Confluent.Kafka.ConsumerConfig.html ConsumerConfig] 
 
-Right now Kafka doesn't have any configuration for Polly. But in the future, I will add that. 
 
 
