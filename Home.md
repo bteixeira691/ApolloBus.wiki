@@ -30,7 +30,7 @@ The IEventHandler<> is the handler for the message/event.
 * Using Event-Driven
 
 
-##  Quick Start
+##  Getting Started
 
 `dotnet add package ApolloBus --version 1.1.4`
 
