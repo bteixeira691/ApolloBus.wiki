@@ -1,0 +1,17 @@
+= Welcome to the ApolloBus wiki! = 
+
+ApolloBus is an EventBus with RabbitMQ Client, Kafka Client, and ServiceBus Azure. Is a simple way to use an EventBus. ApolloBus use Message/Event represented by .NET types and routes by their .NET type.
+
+    public class EventFromMicroserviceA : ApolloBus.Events.Event
+    {
+        public string Name { get; set; }
+        public string Message { get; set; }
+    }
+
+This means that messages are defined by .NET classes. Each distinct message type that you want to send is represented by a class. The class should be public and public read/write properties.
+
+= Digrams = 
+
+[[https:https://github.com/bteixeira691/ApolloBus/blob/master/Images/Diagram.PNG|alt=octocat]]
+[Image:https://github.com/bteixeira691/ApolloBus/blob/master/Images/Diagram.PNG]
+
