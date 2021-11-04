@@ -2,6 +2,17 @@
 
 ApolloBus is an EventBus with RabbitMQ Client, Kafka Client, and ServiceBus Azure. Is a simple way to use an EventBus. ApolloBus use Message/Event represented by .NET types and routes by their .NET type.
 
+**version >=2.2.4**
+```c#
+public class EventFromMicroserviceA : ApolloEvent
+{
+   public string Name { get; set; }
+   public string Message { get; set; }
+}
+```
+
+
+**version <2.2.4**
 ```c#
 public class EventFromMicroserviceA : ApolloBus.Events.Event
 {
