@@ -23,7 +23,7 @@ public class EventFromMicroserviceA : ApolloBus.Events.Event
 
 This means that messages are defined by .NET classes. Each distinct message type that you want to send is represented by a class. The class should be public and public read/write properties.
 
-## Digrams
+## Diagrams
 
 
 ![](https://github.com/bteixeira691/ApolloBus/blob/master/Images/Diagram.PNG)
